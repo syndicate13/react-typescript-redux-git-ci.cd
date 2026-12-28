@@ -6,6 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="5e75e18a-6712-4884-a6c1-aedb827ec590" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.github/workflows/ci.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/ci.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -129,7 +130,7 @@
       <workItem from="1798395137144" duration="1259000" />
       <workItem from="1798459723214" duration="8078000" />
       <workItem from="1798477014739" duration="82000" />
-      <workItem from="1798477430118" duration="4644000" />
+      <workItem from="1798477430118" duration="5693000" />
     </task>
     <servers />
   </component>
