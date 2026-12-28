@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(globalThis.webpackChunkreact_typescript_redux)?globalThis.webpackChunkreact_typescript_redux:globalThis.webpackChunkreact_typescript_redux=[]).push([[230],{526(r,e,t){t.r(e);t(43);var c=t(423),a=t(579);const s=function(){return(0,a.jsx)(c.m,{children:(0,a.jsx)("h1",{children:"\u0421\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u0430"})})};t.d(e,["default",0,s])}}]);
+//# sourceMappingURL=404.e980089e.chunk.js.map
