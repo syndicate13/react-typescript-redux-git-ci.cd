@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5e75e18a-6712-4884-a6c1-aedb827ec590" name="Changes" comment="" />
+    <list default="true" id="5e75e18a-6712-4884-a6c1-aedb827ec590" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.github/workflows/ci.yml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -47,7 +49,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "prettierjs.PrettierConfiguration.Package": "D:\\Уроки\\Уроки React\\react-typescript-redux\\node_modules\\prettier",
+    "prettierjs.PrettierConfiguration.Package": "D:\\Уроки\\Уроки React\\react-typescript-redux-git-ci.cd\\node_modules\\prettier",
     "settings.editor.selected.configurable": "preferences.pluginManager",
     "to.speed.mode.migration.done": "true",
     "ts.external.directory.path": "D:\\Уроки\\Уроки React\\react-typescript-redux-git-ci.cd\\node_modules\\typescript\\lib",
@@ -127,7 +129,7 @@
       <workItem from="1798395137144" duration="1259000" />
       <workItem from="1798459723214" duration="8078000" />
       <workItem from="1798477014739" duration="82000" />
-      <workItem from="1798477430118" duration="320000" />
+      <workItem from="1798477430118" duration="1085000" />
     </task>
     <servers />
   </component>
