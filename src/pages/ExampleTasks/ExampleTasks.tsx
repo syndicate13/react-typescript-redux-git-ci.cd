@@ -1,4 +1,4 @@
-import { NavLink } from 'react-router-dom';
+import { NavLink } from 'react-router';
 
 import { Container } from '../../components/Container/Container';
 // import { Map } from './Tasks/Map';

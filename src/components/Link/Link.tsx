@@ -1,5 +1,5 @@
 import React, { AnchorHTMLAttributes } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink } from 'react-router';
 
 // import { currentLocale, defaultLocale } from '../../lib/core/i18n';
 
