@@ -1,0 +1,48 @@
+{
+  "products": [
+    {
+      "title": "iPhone 12 Pro",
+      "price": 1999,
+      "description": "Невъебенный телефон",
+      "id": "5Z3UaRKhQd4"
+    },
+    {
+      "title": "Второй мой товар",
+      "price": 1882,
+      "description": "Понятия не имею, что это",
+      "id": "rgZex4cfhnk"
+    },
+    {
+      "title": "Четвертый Продукт",
+      "price": 10001,
+      "description": "Описание пятого товара\n",
+      "id": "tUP2827IqrM"
+    },
+    {
+      "title": "Samsung M51",
+      "price": 9600,
+      "description": "Мой телефон",
+      "id": "YtEy9gOn-yk"
+    },
+    {
+      "title": "iPhone 18 Pro",
+      "price": 90000,
+      "description": "Телевонннн",
+      "id": "BOorvNDdC4Q"
+    },
+    {
+      "title": "MSI GP76 Vector",
+      "price": 128000,
+      "description": "Мой ноутбук",
+      "id": "nCJoVME47vk"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Ihor",
+      "email": "ihor@example.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,12 @@
+.listUsers {
+  display: grid;
+  gap: 0.8rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 3rem;
+
+  li {
+    border: 0.1rem solid var(--neutral1000);
+    padding: 0.8rem;
+  }
+}

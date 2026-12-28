@@ -1,0 +1,244 @@
+@mixin display-2xl {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 6.5rem;
+  line-height: 7.8rem;
+}
+
+@mixin display-xl {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 5.4rem;
+  line-height: 6.6rem;
+}
+
+@mixin display-lg {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 4.4rem;
+  line-height: 5.5rem;
+}
+
+@mixin display-md {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 3.7rem;
+  line-height: 4.5rem;
+}
+
+@mixin display-sm {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 3.1rem;
+  line-height: 4rem;
+}
+
+@mixin display-xs {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 2.6rem;
+  line-height: 3.4rem;
+}
+
+@mixin text-xl {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 2.1rem;
+  line-height: 2.9rem;
+}
+
+@mixin text-lg {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.8rem;
+  line-height: 2.6rem;
+}
+
+@mixin text-md {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 2.2rem;
+}
+
+@mixin text-sm {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.2rem;
+  line-height: 1.6rem;
+}
+
+@mixin text-xs {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+// Light
+@mixin display-2xl-light {
+  @include display-2xl;
+  font-weight: 300;
+}
+
+@mixin display-xl-light {
+  @include display-xl;
+  font-weight: 300;
+}
+
+@mixin display-lg-light {
+  @include display-lg;
+  font-weight: 300;
+}
+
+@mixin display-md-light {
+  @include display-md;
+  font-weight: 300;
+}
+
+@mixin display-sm-light {
+  @include display-sm;
+  font-weight: 300;
+}
+
+@mixin display-xs-light {
+  @include display-xs;
+  font-weight: 300;
+}
+
+@mixin text-xl-light {
+  @include text-xl;
+  font-weight: 300;
+}
+
+@mixin text-lg-light {
+  @include text-lg;
+  font-weight: 300;
+}
+
+@mixin text-md-light {
+  @include text-md;
+  font-weight: 300;
+}
+
+@mixin text-sm-light {
+  @include text-sm;
+  font-weight: 300;
+}
+
+@mixin text-xs-light {
+  @include text-xs;
+  font-weight: 300;
+}
+
+// Medium
+@mixin display-2xl-medium {
+  @include display-2xl;
+  font-weight: 500;
+}
+
+@mixin display-xl-medium {
+  @include display-xl;
+  font-weight: 500;
+}
+
+@mixin display-lg-medium {
+  @include display-lg;
+  font-weight: 500;
+}
+
+@mixin display-md-medium {
+  @include display-md;
+  font-weight: 500;
+}
+
+@mixin display-sm-medium {
+  @include display-sm;
+  font-weight: 500;
+}
+
+@mixin display-xs-medium {
+  @include display-xs;
+  font-weight: 500;
+}
+
+@mixin text-xl-medium {
+  @include text-xl;
+  font-weight: 500;
+}
+
+@mixin text-lg-medium {
+  @include text-lg;
+  font-weight: 500;
+}
+
+@mixin text-md-medium {
+  @include text-md;
+  font-weight: 500;
+}
+
+@mixin text-sm-medium {
+  @include text-sm;
+  font-weight: 500;
+}
+
+@mixin text-xs-medium {
+  @include text-xs;
+  font-weight: 500;
+}
+
+// Bold
+@mixin display-2xl-bold {
+  @include display-2xl;
+  font-weight: 700;
+}
+
+@mixin display-xl-bold {
+  @include display-xl;
+  font-weight: 700;
+}
+
+@mixin display-lg-bold {
+  @include display-lg;
+  font-weight: 700;
+}
+
+@mixin display-md-bold {
+  @include display-md;
+  font-weight: 700;
+}
+
+@mixin display-sm-bold {
+  @include display-sm;
+  font-weight: 700;
+}
+
+@mixin display-xs-bold {
+  @include display-xs;
+  font-weight: 700;
+}
+
+@mixin text-xl-bold {
+  @include text-xl;
+  font-weight: 700;
+}
+
+@mixin text-lg-bold {
+  @include text-lg;
+  font-weight: 700;
+}
+
+@mixin text-md-bold {
+  @include text-md;
+  font-weight: 700;
+}
+
+@mixin text-sm-bold {
+  @include text-sm;
+  font-weight: 700;
+}
+
+@mixin text-xs-bold {
+  @include text-xs;
+  font-weight: 700;
+}

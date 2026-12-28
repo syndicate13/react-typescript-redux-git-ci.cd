@@ -1,0 +1,38 @@
+.listUsers {
+  display: grid;
+  gap: 0.8rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 3rem;
+
+  li {
+    border: 0.1rem solid var(--neutral1000);
+    padding: 0.8rem;
+  }
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 3rem;
+
+  &__item {
+    min-width: 3rem;
+    height: 3rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.8rem;
+    border: 0.1rem solid var(--neutral1000);
+    margin-right: -0.1rem;
+    cursor: pointer;
+    user-select: none;
+
+    &_active {
+      font-weight: 700;
+      color: var(--neutral0);
+      background: var(--neutral1000);
+    }
+  }
+}

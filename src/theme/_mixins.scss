@@ -1,0 +1,17 @@
+//@mixin notchHandling {
+//  // handle the "Notch" https://css-tricks.com/the-notch-and-css/
+//  /* iOS 11 */
+//  padding-top: constant(safe-area-inset-top);
+//
+//  /* iOS 11.2+ */
+//  padding-top: env(safe-area-inset-top);
+//}
+//
+//@mixin unselectable {
+//  -webkit-touch-callout: none;
+//  -webkit-user-select: none;
+//  -khtml-user-select: none;
+//  -moz-user-select: none;
+//  -ms-user-select: none;
+//  user-select: none;
+//}

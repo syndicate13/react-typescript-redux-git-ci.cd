@@ -1,0 +1,21 @@
+@import 'src/styles/typography';
+
+.navigate {
+  display: inline-flex;
+  gap: 3rem;
+
+  &__item {
+    color: var(--neutral0);
+    text-decoration: none;
+    @include text-lg;
+    transition: all 0.15s;
+
+    &:hover {
+      color: var(--links);
+    }
+
+    &_active {
+      color: var(--links);
+    }
+  }
+}

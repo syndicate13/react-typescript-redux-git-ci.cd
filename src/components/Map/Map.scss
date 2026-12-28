@@ -1,0 +1,19 @@
+@use 'src/styles/typography';
+
+.popup {
+  @include typography.text-md;
+
+  .leaflet-popup-content-wrapper {
+    border-radius: 0;
+  }
+}
+
+.leaflet-container {
+  font-size: 1.5rem;
+}
+
+.leaflet-ruler-tooltip {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}

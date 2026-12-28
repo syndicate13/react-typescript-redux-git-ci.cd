@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5e75e18a-6712-4884-a6c1-aedb827ec590" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="C:/xampp/php/php.exe" />
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="ProjectErrors" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3CfqfzIHvVAx6vTj6guFv2Z2LjO" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "D:/Уроки/Уроки React/react-typescript-redux/src/components",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "prettierjs.PrettierConfiguration.Package": "D:\\Уроки\\Уроки React\\react-typescript-redux\\node_modules\\prettier",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "D:\\Уроки\\Уроки React\\react-typescript-redux-git-ci.cd\\node_modules\\typescript\\lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Уроки\Уроки React\react-typescript-redux\src\components" />
+      <recent name="D:\Уроки\Уроки React\react-typescript-redux\src\pages" />
+      <recent name="D:\Уроки\Уроки React\react-typescript-redux\src\pages\ExampleTasks\src" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Уроки\Уроки React\react-typescript-redux\src\pages\ExampleTasks\Tasks\ToDo" />
+      <recent name="D:\Уроки\Уроки React\react-typescript-redux\src\pages\ExampleTasks\Tasks\SearchComponent" />
+      <recent name="D:\Уроки\Уроки React\react-typescript-redux\src\hooks" />
+      <recent name="D:\Уроки\Уроки React\react-typescript-redux\public\images" />
+      <recent name="D:\Уроки\Уроки React\react-typescript-redux\public" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-e03c56caf84a-JavaScript-PS-252.23892.419" />
+        <option value="bundled-php-predefined-a98d8de5180a-c72577f2c82f-com.jetbrains.php.sharedIndexes-PS-252.23892.419" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5e75e18a-6712-4884-a6c1-aedb827ec590" name="Changes" comment="" />
+      <created>1776787079689</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776787079689</updated>
+      <workItem from="1776787081583" duration="133000" />
+      <workItem from="1776787225515" duration="674000" />
+      <workItem from="1776882503016" duration="972000" />
+      <workItem from="1776949003298" duration="1703000" />
+      <workItem from="1776960467585" duration="5219000" />
+      <workItem from="1777034481001" duration="4185000" />
+      <workItem from="1777285704094" duration="17404000" />
+      <workItem from="1777370327508" duration="3201000" />
+      <workItem from="1777385635010" duration="7240000" />
+      <workItem from="1777461934962" duration="8848000" />
+      <workItem from="1777545789330" duration="7577000" />
+      <workItem from="1778150104064" duration="9125000" />
+      <workItem from="1778345856218" duration="2883000" />
+      <workItem from="1780939862877" duration="1335000" />
+      <workItem from="1784056231301" duration="5562000" />
+      <workItem from="1792263301313" duration="3000" />
+      <workItem from="1793534533019" duration="1173000" />
+      <workItem from="1793552184229" duration="19000" />
+      <workItem from="1793552607231" duration="2542000" />
+      <workItem from="1794661085307" duration="8830000" />
+      <workItem from="1794832784715" duration="12032000" />
+      <workItem from="1794854745153" duration="4578000" />
+      <workItem from="1794925020953" duration="16997000" />
+      <workItem from="1795001209500" duration="10835000" />
+      <workItem from="1795714420878" duration="1448000" />
+      <workItem from="1795941561516" duration="16431000" />
+      <workItem from="1795986498217" duration="7910000" />
+      <workItem from="1796154367361" duration="4304000" />
+      <workItem from="1796207715934" duration="665000" />
+      <workItem from="1796221811635" duration="5647000" />
+      <workItem from="1796377853929" duration="15781000" />
+      <workItem from="1796471216589" duration="9862000" />
+      <workItem from="1796553215825" duration="14871000" />
+      <workItem from="1796650397439" duration="1828000" />
+      <workItem from="1796982483642" duration="9039000" />
+      <workItem from="1797434938712" duration="12948000" />
+      <workItem from="1797929911249" duration="4538000" />
+      <workItem from="1797961155261" duration="765000" />
+      <workItem from="1798122550482" duration="642000" />
+      <workItem from="1798213858268" duration="6548000" />
+      <workItem from="1798290871253" duration="14508000" />
+      <workItem from="1798395137144" duration="1259000" />
+      <workItem from="1798459723214" duration="8078000" />
+      <workItem from="1798477014739" duration="82000" />
+      <workItem from="1798477430118" duration="320000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="dependencySupport" implementationName="javascript:npm:react" />
+    <option featureType="dependencySupport" implementationName="javascript:npm:prettier" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

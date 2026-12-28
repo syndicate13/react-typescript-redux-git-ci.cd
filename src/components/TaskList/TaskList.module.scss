@@ -1,0 +1,29 @@
+.taskWrapper {
+  display: flex;
+  flex-flow: column;
+  gap: 2.4rem;
+}
+
+.taskList {
+  display: grid;
+  gap: 0.8rem;
+
+  &__item {
+    border: 0.1rem solid var(--neutral1000);
+    padding: 0.8rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1.6rem;
+    user-select: none;
+  }
+
+  &__itemInner {
+    display: inline-flex;
+    gap: 0.8rem;
+    align-items: center;
+  }
+}
+
+.textCrossLine {
+  text-decoration: line-through;
+}

@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%; /* 62.5% of 16px = 10px */
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  -webkit-focus-ring-color: rgba(255, 255, 255, 0);
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans',
+    'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 1.6rem;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+:root {
+  --color-white: #ffffff;
+
+  --neutral0: #ffffff;
+  --neutral100: #eceef3;
+  --neutral200: #dadde7;
+  --neutral300: #c1c6d7;
+  --neutral400: #a2aac3;
+  --neutral500: #848ca3;
+  --neutral600: #63697d;
+  --neutral700: #3d4251;
+  --neutral800: #2b2f3c;
+  --neutral900: #171a24;
+  --neutral1000: #0e1016;
+
+  --links: #3893ff;
+
+  --danger: #f84747;
+
+  --success: #3fbd71;
+
+  --primary100: linear-gradient(0deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),
+    conic-gradient(from 197.03deg at 40.33% 140.15%, #005bea 0deg, #00c6fb 360deg);
+  --primary200: linear-gradient(0deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)),
+    conic-gradient(from 197.03deg at 40.33% 140.15%, #005bea 0deg, #00c6fb 360deg);
+  --primary400: linear-gradient(0deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)),
+    conic-gradient(from 197.03deg at 40.33% 140.15%, #005bea 0deg, #00c6fb 360deg);
+  --primary600: conic-gradient(from 197.03deg at 40.33% 140.15%, #005bea 0deg, #00c6fb 360deg);
+  --primary800: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+    conic-gradient(from 197.03deg at 40.33% 140.15%, #005bea 0deg, #00c6fb 360deg);
+
+  --alternative: linear-gradient(95.87deg, #f75454 0%, #b353af 50%, #5062bf 100%);
+
+  --favourites: linear-gradient(132.54deg, #f77896 22.9%, #e02c9d 104.68%);
+
+  --section-shops: linear-gradient(180deg, #db3b50 0%, #c92a39 100%);
+  --section-services: linear-gradient(180deg, #73c6dc 0%, #00a8d0 100%);
+  --section-food: linear-gradient(180deg, #abcc6d 0%, #7cbb5a 100%);
+  --section-entertainment: linear-gradient(180deg, #f1c15c 0%, #edac1a 100%);
+  --section-kids: linear-gradient(93.96deg, #e387aa 0%, #dd5484 100%);
+
+  --sale: linear-gradient(161.92deg, #d64d42 34.24%, #fb8b4f 100%);
+  --offers: linear-gradient(161.92deg, #e97a25 35.42%, #e7a234 100%);
+  --news: linear-gradient(145.32deg, #babb44 40.74%, #e2e351 100%);
+  --opening: linear-gradient(161.92deg, #3c93d2 25.49%, #3c5dd2 100%);
+  --new-collection: linear-gradient(160.94deg, #35a557 31.92%, #2ba49d 100%);
+  --gifts: linear-gradient(161.92deg, #8a53b3 63.53%, #e181c6 100%);
+
+  --point-a: linear-gradient(147.27deg, #62d1be 12.74%, #32c3a0 33.58%, #429951 73%);
+  --zone-a: #429951;
+  --point-b: linear-gradient(146.47deg, #fbff31 0%, #ffec3f 17.66%, #f0b726 64.27%);
+  --zone-b: #d7ce00;
+  --point-c: linear-gradient(154.74deg, #e88c4a 0%, #f84e4e 62.69%), #f84e4e;
+  --zone-c: #f84e4e;
+  --point-d: linear-gradient(146.47deg, #fbc18b 0%, #ff994b 32.72%, #bf5f16 99.73%), #ff8528;
+  --zone-d: #ff8528;
+  --point-e: linear-gradient(146.47deg, #10c8d4 10.76%, #10a5d4 36.36%, #217ce0 77.91%);
+  --zone-e: #217ce0;
+  --point-f: linear-gradient(146.47deg, #d780da 0%, #5961be 99.73%), #c64bd2;
+  --zone-f: #c64bd2;
+
+  /*  Неутвержденные цвета*/
+  --hover: conic-gradient(from 184.02deg at 6.41% 279%, #00c6fb 0deg, #005bea 358.85deg, #00c6fb 360deg);
+  --grey-50: rgba(128, 136, 163, 0.5);
+  --grey-08: rgba(128, 136, 163, 0.08);
+  --grey-16: rgba(128, 136, 163, 0.16);
+  --dark-01: rgba(23, 26, 36, 0.01);
+  --white-42: rgba(255, 255, 255, 0.42);
+  --black: #000;
+  --black-05: rgba(0, 0, 0, 0.05);
+  --black-42: rgba(0, 0, 0, 0.42);
+  --black-88: rgba(0, 0, 0, 0.88);
+  --neutral0-opacity88: rgba(255, 255, 255, 0.88);
+  --neutral100-opacity54: rgba(236, 238, 243, 0.54);
+  --neutral400-opacity18: rgba(132, 140, 163, 0.18);
+  --neutral400-opacity54: rgba(132, 140, 163, 0.54);
+  --neutral800-opacity88: rgba(43, 47, 60, 0.88);
+  --neutral900-opacity90: rgba(23, 26, 36, 0.9);
+  --neutral1000-opacity90: rgba(14, 16, 22, 0.9);
+}
