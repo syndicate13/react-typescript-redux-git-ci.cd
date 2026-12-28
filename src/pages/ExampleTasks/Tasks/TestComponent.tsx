@@ -1,19 +1,19 @@
 import React from 'react';
 
-type Role = 'admin' | 'user' | 'manager';
-interface User {
-  id: number;
-  name: string;
-  role: Role;
-}
-
-interface User2 {
-  id: number;
-  name: string;
-  age: number;
-}
-
-type TransactionType = Partial<'income' | 'expense'>;
+// type Role = 'admin' | 'user' | 'manager';
+// interface User {
+//   id: number;
+//   name: string;
+//   role: Role;
+// }
+//
+// interface User2 {
+//   id: number;
+//   name: string;
+//   age: number;
+// }
+//
+// type TransactionType = Partial<'income' | 'expense'>;
 
 export function TestComponent() {
   // Группировка объектов по роли (Классика live coding)
@@ -344,4 +344,4 @@ export function TestComponent() {
 
   return <div>1</div>;
 }
-type Product = { id: number; title: string; category: string };
+// type Product = { id: number; title: string; category: string };

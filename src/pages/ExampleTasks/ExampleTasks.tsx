@@ -1,19 +1,19 @@
 import { NavLink } from 'react-router-dom';
 
 import { Container } from '../../components/Container/Container';
-import { Map } from './Tasks/Map';
-import { Set } from './Tasks/Set';
-import { Promises } from './Tasks/Promises';
-import { AsyncAwait } from './Tasks/AsyncAwait';
-import { Objects } from './Tasks/Objects';
-import { TypeScript } from './Tasks/TypeScript';
-import { useToggle } from '../../hooks/useToggle';
+// import { Map } from './Tasks/Map';
+// import { Set } from './Tasks/Set';
+// import { Promises } from './Tasks/Promises';
+// import { AsyncAwait } from './Tasks/AsyncAwait';
+// import { Objects } from './Tasks/Objects';
+// import { TypeScript } from './Tasks/TypeScript';
+// import { useToggle } from '../../hooks/useToggle';
 import { TestComponent } from './Tasks/TestComponent';
 
 import styles from './ExampleTasks.module.scss';
 
 export function ExampleTasks() {
-  const [toggle, isOpen] = useToggle(false);
+  // const [toggle, isOpen] = useToggle(false);
 
   return (
     <Container>

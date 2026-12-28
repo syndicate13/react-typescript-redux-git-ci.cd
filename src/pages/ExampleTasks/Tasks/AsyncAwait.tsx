@@ -31,9 +31,9 @@ export function AsyncAwait() {
     };
   }
 
-  // fetchUserWithAvatar(false)
-  //   .then(r => console.log(r))
-  //   .catch(e => console.log(e));
+  fetchUserWithAvatar(false)
+    .then(r => console.log(r))
+    .catch(e => console.log(e));
 
   interface Post {
     id: number;
@@ -84,9 +84,9 @@ export function AsyncAwait() {
     return { post, comments };
   }
 
-  // fetchPostWithComments(1)
-  //   .then(post => console.log(post))
-  //   .catch(console.error);
+  fetchPostWithComments(1)
+    .then(post => console.log(post))
+    .catch(console.error);
 
   // 3: «Страница с пользователями» (реальный сценарий)
   interface User {
@@ -126,6 +126,6 @@ export function AsyncAwait() {
     return { users, total, page, totalPages };
   }
 
-  // fetchUsersPage(1, 3).then(console.log);
+  fetchUsersPage(1, 3).then(console.log);
   return <div></div>;
 }

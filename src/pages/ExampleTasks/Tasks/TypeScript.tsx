@@ -1,20 +1,20 @@
 import React from 'react';
 
-interface User {
-  id: number;
-  name: string;
-  email: string;
-  password: string;
-  avatar?: string;
-  role: 'admin' | 'user';
-}
+// interface User {
+//   id: number;
+//   name: string;
+//   email: string;
+//   password: string;
+//   avatar?: string;
+//   role: 'admin' | 'user';
+// }
 
-type UserPreview = Omit<User, 'email' | 'password'>;
-type UserCredentials = Pick<User, 'email' | 'password'>;
-const role: User['role'] = 'admin';
+// type UserPreview = Omit<User, 'email' | 'password'>;
+// type UserCredentials = Pick<User, 'email' | 'password'>;
+// const role: User['role'] = 'admin';
 
 export function TypeScript() {
-  return <div></div>;
+  return <div>1</div>;
 }
 
 // const mapper = <T, U>(arr: T[], cb: (item: T) => U): U[] => {

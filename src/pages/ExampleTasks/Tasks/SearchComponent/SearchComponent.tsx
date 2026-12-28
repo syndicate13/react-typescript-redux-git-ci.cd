@@ -1,4 +1,4 @@
-import { ChangeEvent, KeyboardEvent, useEffect, useState } from 'react';
+import { ChangeEvent, /*KeyboardEvent,*/ useEffect, useState } from 'react';
 import { Container } from '../../../../components/Container/Container';
 
 const useDebounce = (value: string, daley: number): string => {
@@ -64,26 +64,26 @@ interface IUser {
   title: string;
 }
 
-function Autocomplete() {
-  const handleKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
-    if (e.key === 'ArrowUp') {
-      console.log('ArrowUp');
-    }
-    if (e.key === 'ArrowDown') {
-      console.log('ArrowDown');
-    }
-    if (e.key === 'Enter') {
-      console.log('Enter');
-    }
-  };
-  return (
-    <ul style={{ border: '1px solid #000' }}>
-      <li>1</li>
-      <li>2</li>
-      <li>3</li>
-    </ul>
-  );
-}
+// function Autocomplete() {
+//   const handleKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
+//     if (e.key === 'ArrowUp') {
+//       console.log('ArrowUp');
+//     }
+//     if (e.key === 'ArrowDown') {
+//       console.log('ArrowDown');
+//     }
+//     if (e.key === 'Enter') {
+//       console.log('Enter');
+//     }
+//   };
+//   return (
+//     <ul style={{ border: '1px solid #000' }}>
+//       <li>1</li>
+//       <li>2</li>
+//       <li>3</li>
+//     </ul>
+//   );
+// }
 
 export function SearchComponent() {
   const [search, setSearch] = useState<string>('');

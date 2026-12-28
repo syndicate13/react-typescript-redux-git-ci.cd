@@ -4,7 +4,7 @@ import { Input } from '../../../../components/Input/Input';
 import { TextArea } from '../../../../components/TextArea/TextArea';
 import { useFetch } from '../../../../hooks/useFetch';
 import { useForm } from 'react-hook-form';
-import { memo, useCallback, useEffect, useState } from 'react';
+import { memo, useCallback, useState } from 'react';
 
 interface IFormData {
   title: string;
