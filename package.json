@@ -35,6 +35,7 @@
     "dev": "concurrently \"npm run server\" \"npm run start\"",
     "build": "craco build",
     "test": "craco test",
+    "lint": "eslint src --ext .ts,.tsx",
     "eject": "react-scripts eject"
   },
   "eslintConfig": {
